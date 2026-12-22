@@ -1,15 +1,67 @@
-# Hi, I'm Daniel Nybbson
+<h1 align="center">Daniel Nybbson</h1>
 
-I'm a full-stack developer based in Brazil, working at INDT.
+<h3 align="center">Full Stack Developer</h3>
 
-I build web applications with TypeScript. At work, I've focused on making complex forms easier to use, from keyboard navigation to clear feedback when a required file is missing.
+<p align="center">
+  Brazil • INDT • GetValue
+</p>
 
-Through GetValue, I also build online stores for small businesses. I enjoy working on both sides of an order, from the customer's checkout to the dashboard the team uses to manage it.
+---
 
-## Tools I use
+## About me
 
-- **Frontend** — React, Next.js, TypeScript, Sass
-- **Backend** — Node.js, NestJS, PostgreSQL, Prisma
-- **Development** — Docker, Git, ESLint
+I'm a Full Stack Developer based in Brazil, currently working at INDT.
 
-I'm interested in accessibility and in building tools that make everyday work easier for small businesses.
+I develop web applications using modern technologies, with a focus on software quality, accessibility, maintainability and user experience.
+
+Through GetValue, I also develop digital solutions for businesses, including e-commerce platforms and management systems.
+
+I'm continuously expanding my knowledge in software engineering, cloud computing and artificial intelligence.
+
+## Tech Stack
+
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,html,css,sass" />
+</p>
+
+### Backend & Database
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,postgres,prisma" />
+</p>
+
+### Tools & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,vscode" />
+</p>
+
+## Professional Experience
+
+**INDT — Full Stack Developer**
+
+- Development of enterprise web applications.
+- Implementation of reusable components.
+- Accessibility and form validation.
+- Code quality and collaborative development.
+
+**GetValue — Software Development**
+
+- E-commerce development.
+- Business management systems.
+- Custom digital solutions for businesses.
+
+## Areas of Interest
+
+- Software Architecture
+- Artificial Intelligence
+- Cloud Computing
+- Cybersecurity
+
+---
+
+<p align="center">
+  Open to international opportunities and professional collaborations.
+</p>
